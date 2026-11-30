@@ -14,14 +14,17 @@ updates:
     schedule:
       interval: "monthly"
     ignore:
-      # chai is esmodule only.
-      - dependency-name: "chai"
-        versions: [">=5.0.0"]
-      # sinon-chai 4.x+ supports chai 5.x+.
-      - dependency-name: "sinon-chai"
-        versions: [">=4.0.0"]
+      # 1.x is the legacy implementation that test/index.test.js uses to check compatibility.
+      - dependency-name: "@mongodb-js/zstd"
+        versions: [">=2.0.0"]
       # we ignore TS as a part of quarterly dependency updates.
       - dependency-name: "typescript"
+      # ESLint 10 only reads eslint.config.* files, and this repo uses .eslintrc.json (NODE-7821, NODE-7816).
+      - dependency-name: "eslint"
+        versions: [">=10.0.0"]
+      # node-gyp 13+ drops Node 20 (NODE-7803).
+      - dependency-name: "node-gyp"
+        versions: [">=13.0.0"]
 
     groups:
       prod-dependencies:
