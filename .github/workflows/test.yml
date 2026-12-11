@@ -50,7 +50,8 @@ jobs:
     strategy:
       matrix:
         linux_arch: [s390x, arm64, amd64]
-        node: [22.24.0, 24.x, latest]
+        # TODO(NODE-8066): add latest once Node 27 runs in the glibc and musl containers
+        node: [22.24.0, 24.x]
       fail-fast: false
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -91,7 +92,8 @@ jobs:
     strategy:
       matrix:
         linux_arch: [amd64, arm64]
-        node: [22.24.0, 24.x, latest]
+        # TODO(NODE-8066): add latest once Node 27 runs in the glibc and musl containers
+        node: [22.24.0, 24.x]
       fail-fast: false
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
