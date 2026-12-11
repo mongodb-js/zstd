@@ -38,7 +38,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Install Node and dependencies
-        uses: mongodb-labs/drivers-github-tools/node/setup@99b1cbd729bc83bf7fc74e1b2a97fffad3d65d7b # v3.1.1
+        uses: mongodb-labs/drivers-github-tools/node/setup@034ec34103f5a8080e19e09af25f0f6b7597bf8a # v3.2.0
         with:
           ignore_install_scripts: true
 
@@ -96,7 +96,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Install Node and dependencies
-        uses: mongodb-labs/drivers-github-tools/node/setup@99b1cbd729bc83bf7fc74e1b2a97fffad3d65d7b # v3.1.1
+        uses: mongodb-labs/drivers-github-tools/node/setup@034ec34103f5a8080e19e09af25f0f6b7597bf8a # v3.2.0
         with:
           ignore_install_scripts: true
 
