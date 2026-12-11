@@ -12,7 +12,7 @@ jobs:
     strategy:
       matrix:
         os: [macos-latest, windows-2022, macos-26-intel]
-        node: [20.19.0, 22.x, 24.x]
+        node: [22.24.0, 24.x]
       fail-fast: false
     runs-on: ${{ matrix.os }}
     steps:
@@ -50,7 +50,7 @@ jobs:
     strategy:
       matrix:
         linux_arch: [s390x, arm64, amd64]
-        node: [20.19.0, 22.x, 24.x]
+        node: [22.24.0, 24.x]
       fail-fast: false
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -91,7 +91,7 @@ jobs:
     strategy:
       matrix:
         linux_arch: [amd64, arm64]
-        node: [20.19.0, 22.x, 24.x]
+        node: [22.24.0, 24.x]
       fail-fast: false
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
