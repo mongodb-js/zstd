@@ -22,9 +22,6 @@ updates:
       # ESLint 10 only reads eslint.config.* files, and this repo uses .eslintrc.json (NODE-7821, NODE-7816).
       - dependency-name: "eslint"
         versions: [">=10.0.0"]
-      # node-gyp 13+ drops Node 20 (NODE-7803).
-      - dependency-name: "node-gyp"
-        versions: [">=13.0.0"]
 
     groups:
       prod-dependencies:

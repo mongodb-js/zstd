@@ -1,5 +1,5 @@
 FROM redhat/ubi8 AS build
-ARG NODE_VERSION=20.19.3
+ARG NODE_VERSION=22.24.0
 # Possible values: s390x, arm64, x64
 ARG NODE_ARCH
 ADD https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-${NODE_ARCH}.tar.gz /
