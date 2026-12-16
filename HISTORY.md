@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [8.0.0-alpha](https://github.com/mongodb-js/zstd/compare/v7.0.1...v8.0.0-alpha) (2026-12-16)
+
+
+### ⚠ BREAKING CHANGES
+
+* **NODE-7712:** require Node.js 22.24.0 or later ([#145](https://github.com/mongodb-js/zstd/issues/145))
+
+### Features
+
+* **NODE-7712:** require Node.js 22.24.0 or later ([#145](https://github.com/mongodb-js/zstd/issues/145)) ([eeacf42](https://github.com/mongodb-js/zstd/commit/eeacf425764450a899dc9b29719263476fce2bf7))
+
 ## [7.0.1](https://github.com/mongodb-js/zstd/compare/v7.0.0...v7.0.1) (2026-11-30)
 
 
