@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [8.0.0](https://github.com/mongodb-js/zstd/compare/v8.0.0-alpha...v8.0.0) (2026-12-21)
+
+
+### Miscellaneous Chores
+
+* prepare for 8.0 release ([#151](https://github.com/mongodb-js/zstd/issues/151)) ([b05179d](https://github.com/mongodb-js/zstd/commit/b05179de69aa330bb4e82316220ef3e71e2aa733))
+
 ## [8.0.0-alpha](https://github.com/mongodb-js/zstd/compare/v7.0.1...v8.0.0-alpha) (2026-12-16)
 
 
